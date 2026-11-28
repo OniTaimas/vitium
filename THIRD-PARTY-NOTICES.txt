@@ -1,18 +1,24 @@
-Componentes de terceros usados en Vitium / Third-party components used in Vitium
+Componentes de terceros usados en Vitium
+Third-party components used in Vitium
 
 Electron (MIT): https://github.com/electron/electron
   Chromium y sus dependencias: ver LICENSES.chromium.html junto al ejecutable.
-React y React DOM (MIT): https://github.com/facebook/react
+  Chromium and its dependencies: see LICENSES.chromium.html next to the executable.
+React y React DOM / React and React DOM (MIT): https://github.com/facebook/react
 Zustand (MIT): https://github.com/pmndrs/zustand
-Vite (MIT, solo para compilar): https://github.com/vitejs/vite
+Vite (MIT, solo para compilar / build tool only): https://github.com/vitejs/vite
 gifenc (MIT): https://github.com/mattdesl/gifenc
 koffi (MIT): https://github.com/Koromix/koffi
-Mediabunny (MPL-2.0, sin modificar): https://github.com/Vanilagy/mediabunny
-MediaPipe Face Mesh y Selfie Segmentation (Apache-2.0): https://github.com/google-ai-edge/mediapipe
+Mediabunny (MPL-2.0, sin modificar / unmodified): https://github.com/Vanilagy/mediabunny
+MediaPipe Face Mesh y Selfie Segmentation / Face Mesh and Selfie Segmentation (Apache-2.0):
+  https://github.com/google-ai-edge/mediapipe
   Cambio: face_mesh_solution_wasm_bin.js se parchó para no usar eval ni new Function,
   porque la política de seguridad de contenido de la app no lo permite.
-Fuentes (SIL Open Font License 1.1, permite uso comercial): Orbitron, Inter, Open Sans,
-  JetBrains Mono, Rajdhani, Press Start 2P, Pixelify Sans, VT323. https://openfontlicense.org
+  Change: face_mesh_solution_wasm_bin.js was patched to avoid eval and new Function,
+  because the app's content security policy does not allow them.
+Fuentes / Fonts (SIL Open Font License 1.1, permite uso comercial / commercial use allowed):
+  Orbitron, Inter, Open Sans, JetBrains Mono, Rajdhani, Press Start 2P, Pixelify Sans, VT323
+  https://openfontlicense.org
 
 Los textos completos de cada licencia están en los repositorios enlazados.
 Full licence texts are in the linked repositories.
