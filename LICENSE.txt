@@ -1,0 +1,40 @@
+Vitium
+Copyright (c) 2026 OniTaimas. Todos los derechos reservados.
+
+Licencia de uso (freeware)
+
+Vitium es gratis. Lo puedes descargar, instalar y usar sin pagar nada, tanto para cosas
+personales como para trabajos comerciales (por ejemplo videos o imágenes que publiques o
+vendas). Lo que hagas con Vitium es tuyo.
+
+Puedes compartir el instalador o el zip portable tal como vienen, siempre que sea gratis y
+dejes este archivo y los créditos a OniTaimas.
+
+No está permitido vender Vitium, cobrar por descargarlo, meterlo dentro de otro producto de
+pago, modificar o descompilar sus archivos para redistribuirlo, ni hacerlo pasar por tuyo.
+
+Vitium se entrega tal cual, sin garantías. El autor no se hace responsable por daños o
+pérdidas que puedan venir de su uso.
+
+Vitium incluye componentes de terceros con sus propias licencias (ver
+THIRD-PARTY-NOTICES.txt). Esta licencia no limita los derechos que esas licencias te dan
+sobre esos componentes.
+
+
+End-user licence (freeware)
+
+Vitium is free. You can download, install and use it at no cost, for personal and commercial
+work (for example videos or images you publish or sell). Whatever you make with it is yours.
+
+You can share the installer or the portable zip as they are, as long as it's free and you
+keep this file and the credits to OniTaimas.
+
+You may not sell Vitium, charge for downloading it, bundle it into a paid product, modify or
+decompile its files to redistribute them, or pass it off as your own.
+
+Vitium is provided as is, without warranty of any kind. The author is not liable for any
+damage or loss resulting from its use.
+
+Vitium includes third-party components under their own licences (see
+THIRD-PARTY-NOTICES.txt). This licence doesn't limit the rights those licences give you over
+those components.
