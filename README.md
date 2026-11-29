@@ -74,7 +74,7 @@ En [Releases](../../releases/latest) hay dos opciones:
 
 Necesitas Windows 10 u 11 de 64 bits y una tarjeta de video que soporte WebGL2 (casi cualquiera de los últimos diez años).
 
-Como el ejecutable no está firmado, Windows puede mostrar un aviso de "editor desconocido". Si te pasa, entra en "Más información" y luego "Ejecutar de todas formas". En cada release dejo el archivo `SHA256SUMS.txt` por si quieres comprobar que la descarga está intacta.
+Como el ejecutable no está firmado, al abrirlo Windows puede mostrar la pantalla azul "Windows protegió su PC" (SmartScreen) con editor desconocido. Es normal en programas gratuitos sin certificado de pago: entra en "Más información" y luego en "Ejecutar de todas formas". En cada release dejo el archivo `SHA256SUMS.txt` por si quieres comprobar que la descarga está intacta.
 
 ### Atajos
 
@@ -124,7 +124,7 @@ The name comes from the Latin word *vitium*, meaning defect or flaw.
 
 You need Windows 10 or 11 (64-bit) and a graphics card with WebGL2 support (almost any from the last ten years).
 
-Since the executable isn't code-signed, Windows may warn about an "unknown publisher". If that happens, click "More info" and then "Run anyway". Every release includes `SHA256SUMS.txt` in case you want to check that your download is intact.
+Since the executable isn't code-signed, Windows may show the blue "Windows protected your PC" screen (SmartScreen) with an unknown publisher. This is normal for free programs without a paid certificate: click "More info" and then "Run anyway". Every release includes `SHA256SUMS.txt` in case you want to check that your download is intact.
 
 ### Shortcuts
 
