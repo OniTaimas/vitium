@@ -63,6 +63,7 @@ El nombre viene del latín *vitium*, que significa defecto o falla.
 - Exportar a MP4, WebM, GIF o imagen hasta 4K, con audio
 - Cámara virtual para usarlo en OBS, Discord, Zoom o Meet (necesita OBS instalado)
 - Varios temas para la interfaz, incluidos XP (azul, oliva y plata), Seven Glass y Ten (oscuro y claro), ajustes de carpetas de salida y de GPU, y menús en español o inglés
+- Panel lateral, visor, inspector, timeline y ventanas que puedes agrandar o achicar arrastrando sus bordes
 
 ### Instalar
 
@@ -112,6 +113,7 @@ The name comes from the Latin word *vitium*, meaning defect or flaw.
 - Export to MP4, WebM, GIF or images up to 4K, with audio
 - Virtual camera for OBS, Discord, Zoom or Meet (requires OBS to be installed)
 - Several interface themes, including XP (blue, olive and silver), Seven Glass and Ten (dark and light), settings for output folders and GPU, and menus in English or Spanish
+- Side panel, viewer, inspector, timeline and dialogs you can resize by dragging their edges
 
 ### Install
 
